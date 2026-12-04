@@ -15,3 +15,10 @@ More feature to come through, just maybe :P
 - color options for theme or just color for the texts :white_check_mark: 15.10.2026 
 - maybe photo url in the future
 - need to add tests and CI workflows later :white_check_mark: 15.10.2026 
+
+# Bracket at work
+
+We had the bracket generator in use at this year's Finnish Breakdance Championship, Break SM26!
+![Bracket generator in use](Bracket_at_work.jpeg)
+
+
